@@ -1,4 +1,6 @@
-1. Get github on your computer- just Google this and follow the steps for your respective operating system
+1. Get github on your computer (Follow these steps- https://www.atlassian.com/git/tutorials/install-git)
+
+!! IF YOU HAVE GIT INSTALLED YOU CAN SKIP STEP 1 !!
 
 2. Navigate to whatever folder you want this project to be in (mine is in my Documents folder) via terminal
 
