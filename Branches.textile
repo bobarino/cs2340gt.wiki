@@ -5,7 +5,7 @@ Commit changes
 Push changes (ok since you’re on personal branch)
 When all is done create a pull request
 Delete local branch after
-git pull from sprint (might need to do git checkout — .idea/titan_web.iml then git pull)
+git pull
 
 Branching:
 Create local branch: git checkout -b [INSERT BRANCH NAME]
